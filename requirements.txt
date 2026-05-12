@@ -1,0 +1,21 @@
+#这里是项目需要的插件\>_</
+
+# 核心框架
+streamlit==1.32.0
+langchain==0.1.12
+langchain-community==0.0.28
+langgraph==0.0.26
+
+# 大模型与工具
+spark-ai-python
+openai  #部分LangChain接口兼容需要
+python-dotenv  #用于管理环境变量
+
+# 向量数据库与数据处理
+chromadb
+faiss-cpu
+pypdf
+pandas
+
+# 资源生成
+python-pptx
