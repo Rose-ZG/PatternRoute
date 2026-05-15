@@ -1,21 +1,28 @@
 #这里是项目需要的插件\>_</
 
-# 核心框架
-streamlit==1.32.0
-langchain==0.1.12
-langchain-community==0.0.28
-langgraph==0.0.26
+#核心框架与AI编排
+streamlit==1.35.0
+langchain==0.2.14
+langchain-community==0.2.12
+langchain-huggingface==0.0.3
+langgraph==0.1.23
+pydantic==2.8.2
 
-# 大模型与工具
+#讯飞星火大模型适配
 spark-ai-python
-openai  #部分LangChain接口兼容需要
-python-dotenv  #用于管理环境变量
+python-dotenv==1.0.1
 
-# 向量数据库与数据处理
-chromadb
-faiss-cpu
-pypdf
-pandas
+#向量数据库与本地RAG
+chromadb==0.5.5
+sentence-transformers==3.0.1
+tiktoken==0.7.0
+pypdf==4.3.1
 
-# 资源生成
-python-pptx
+#资源生成 (后期功能预留)
+python-pptx==0.6.23
+pandas==2.2.2
+
+#通讯与底层支撑
+requests==2.32.3
+aiohttp==3.10.5
+uvicorn==0.30.6
